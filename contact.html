@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты | Daniel</title>
+    <meta
+      name="description"
+      content="Контакты Daniel: запись по телефону, через WhatsApp, социальные сети и форма сообщения."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Rubik:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script defer src="assets/main.js"></script>
+  </head>
+  <body data-page="contact">
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="На главную">
+          <span class="brand-mark">D</span>
+          <span class="brand-copy">
+            <strong>Daniel</strong>
+            <small>Manual Therapy &amp; Kinesiology</small>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="about.html">О специалисте</a>
+          <a href="services.html">Услуги</a>
+          <a href="articles.html">Статьи</a>
+          <a href="contact.html">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container page-hero-grid">
+          <div class="reveal">
+            <p class="eyebrow">Контакты</p>
+            <h1 class="display-title">Запись в удобном формате</h1>
+            <p class="hero-lead">
+              Главная задача этой страницы — сократить путь до записи. Контакты вынесены крупно, а форма
+              отправляет сообщение напрямую в WhatsApp.
+            </p>
+          </div>
+          <div class="panel reveal">
+            <p class="panel-label">Самый быстрый способ</p>
+            <p>Написать в WhatsApp и кратко описать жалобу, дату и желаемое время записи.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <article class="contact-card reveal">
+            <p class="section-kicker">Телефон</p>
+            <h2><a href="#" data-phone-link><span data-phone-display>+972 50 123 45 67</span></a></h2>
+            <p>Подходит, если нужно быстро уточнить формат приема или доступность времени.</p>
+          </article>
+          <article class="contact-card reveal">
+            <p class="section-kicker">WhatsApp</p>
+            <h2><a href="#" data-whatsapp-link>Написать сообщение</a></h2>
+            <p>Удобно для записи, вопросов по жалобе и получения точного маршрута до клиники.</p>
+          </article>
+          <article class="contact-card reveal">
+            <p class="section-kicker">Социальные сети</p>
+            <h2>Instagram, Facebook, YouTube</h2>
+            <p>Используйте ссылки ниже, чтобы добавить реальные социальные профили специалиста.</p>
+            <div class="social-row">
+              <a href="#" data-instagram-link target="_blank" rel="noreferrer">Instagram</a>
+              <a href="#" data-facebook-link target="_blank" rel="noreferrer">Facebook</a>
+              <a href="#" data-youtube-link target="_blank" rel="noreferrer">YouTube</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container split-section">
+          <div class="split-copy reveal">
+            <p class="section-kicker">Форма сообщения</p>
+            <h2>Подготовьте короткий запрос и отправьте его в один клик</h2>
+            <p>
+              Форма не требует отдельного backend: после заполнения откроется WhatsApp с готовым сообщением.
+              Такой вариант надежен для первой версии и сразу пригоден к использованию.
+            </p>
+            <form class="contact-form" data-whatsapp-form>
+              <label>
+                Имя
+                <input type="text" name="name" placeholder="Ваше имя" required>
+              </label>
+              <label>
+                Телефон
+                <input type="tel" name="phone" placeholder="+972 ..." required>
+              </label>
+              <label>
+                Основной запрос
+                <input type="text" name="topic" placeholder="Например: боль в пояснице" required>
+              </label>
+              <label>
+                Сообщение
+                <textarea name="message" rows="5" placeholder="Кратко опишите симптомы и желаемое время записи" required></textarea>
+              </label>
+              <button class="button" type="submit">Открыть WhatsApp с сообщением</button>
+              <p class="form-feedback" data-form-feedback>После нажатия откроется WhatsApp с заполненным текстом.</p>
+            </form>
+          </div>
+          <div class="split-side reveal">
+            <article class="map-card">
+              <p class="section-kicker">Локация</p>
+              <h3>Адрес клиники можно уточнить после подтверждения записи</h3>
+              <p>
+                В первой версии проекта адрес оставлен гибким: точный маршрут удобно отправлять пациенту в
+                WhatsApp вместе с подтверждением времени приема.
+              </p>
+              <a class="button button-secondary" href="#" data-whatsapp-link>Уточнить маршрут в WhatsApp</a>
+            </article>
+            <article class="panel small-panel">
+              <p class="panel-label">Режим ответа</p>
+              <p>Сообщения в WhatsApp обычно удобнее всего для первичного контакта и согласования деталей.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">D</span>
+            <span class="brand-copy">
+              <strong>Daniel</strong>
+              <small>Manual Therapy &amp; Kinesiology</small>
+            </span>
+          </a>
+          <p class="footer-note">Контактная страница заточена под быстрый отклик и минимальный путь до записи.</p>
+        </div>
+        <div>
+          <p class="footer-title">Контакты</p>
+          <ul class="footer-links">
+            <li><a href="#" data-phone-link><span data-phone-display>+972 50 123 45 67</span></a></li>
+            <li><a href="#" data-whatsapp-link>WhatsApp</a></li>
+            <li><a href="#" data-instagram-link target="_blank" rel="noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">Разделы</p>
+          <ul class="footer-links">
+            <li><a href="about.html">О специалисте</a></li>
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="articles.html">Статьи</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span data-current-year></span> Daniel.</p>
+      </div>
+    </footer>
+  </body>
+</html>
